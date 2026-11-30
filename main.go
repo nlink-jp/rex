@@ -75,12 +75,12 @@ func run(writer io.Writer, reader io.Reader, regexes []*regexp.Regexp, unique bo
 
 // options holds parsed CLI options for execute().
 type options struct {
-	patterns    []string
-	configFile  string
-	inputFile   string
-	outputFile  string
-	fieldPath   string
-	unique      bool
+	patterns   []string
+	configFile string
+	inputFile  string
+	outputFile string
+	fieldPath  string
+	unique     bool
 }
 
 // execute runs the full CLI pipeline with the given options and I/O defaults.

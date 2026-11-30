@@ -63,10 +63,10 @@ func TestGetNestedField(t *testing.T) {
 			wantOK: false,
 		},
 		{
-			name: "value is a number",
-			obj:  map[string]interface{}{"count": float64(42)},
-			path: "count",
-			want: float64(42),
+			name:   "value is a number",
+			obj:    map[string]interface{}{"count": float64(42)},
+			path:   "count",
+			want:   float64(42),
 			wantOK: true,
 		},
 		{
