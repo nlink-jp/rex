@@ -2,6 +2,8 @@
 
 ## [Unreleased]
 
+## v1.3.2 - 2026-12-31
+
 ### Changed
 
 - `make vuln` — and so `make package` — scans every platform in `PLATFORMS`,
